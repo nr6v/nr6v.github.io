@@ -166,12 +166,24 @@ run(() => {
   new ResizeObserver(fit).observe(canvas);
   fit();
 
-  // Bright at the top and at the end, quieter behind the text
-  const contact = byId("contact");
+  let frame = 0;
+  let shown = false;
+  const loop = (time) => {
+    frame = 0;
+    if (!shown) return;
+    draw(time);
+    frame = requestAnimationFrame(loop);
+  };
+
+  // Only on the home screen: they fade out as the game section comes in, then stop
+  const game = byId("game");
   scrollParts.push((height) => {
-    const start = 1 - between(window.scrollY, height * 0.35, height);
-    const end = 1 - between(contact.getBoundingClientRect().top, height * 0.15, height * 0.9);
-    canvas.style.opacity = (0.34 + 0.66 * Math.max(start, end)).toFixed(3);
+    const light = between(game.getBoundingClientRect().top, height * 0.3, height * 0.85);
+    canvas.style.opacity = light.toFixed(3);
+    canvas.style.visibility = light ? "" : "hidden";
+    if (light && !shown) lastScroll = window.scrollY;
+    shown = light > 0;
+    if (shown && !frame && !reduceMotion) frame = requestAnimationFrame(loop);
   });
 
   if (reduceMotion) return;
@@ -183,11 +195,8 @@ run(() => {
   }, { passive: true });
   document.documentElement.addEventListener("pointerleave", () => { mouse.on = 0; });
 
-  let frame = 0;
-  const loop = (time) => { draw(time); frame = requestAnimationFrame(loop); };
-  frame = requestAnimationFrame(loop);
-  canvas.addEventListener("webglcontextlost", (event) => { event.preventDefault(); cancelAnimationFrame(frame); });
-  canvas.addEventListener("webglcontextrestored", () => { prepare(); frame = requestAnimationFrame(loop); });
+  canvas.addEventListener("webglcontextlost", (event) => { event.preventDefault(); cancelAnimationFrame(frame); frame = 0; });
+  canvas.addEventListener("webglcontextrestored", () => { prepare(); requestScroll(); });
 });
 
 // Home: the text steps back and fades as you scroll away from it
