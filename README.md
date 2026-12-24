@@ -15,7 +15,7 @@ Designed entirely from scratch, the goal was to make it intuitive — just by sc
 
 This website is structured into 7 main parts:
 	•	Home: Introduces who I am, with key numbers, over a field of blue stars that follows the mouse.
-	•	Game: Presents Roll a Monkey (coming soon), with pictures of the game and a mini roll machine to try.
+	•	Game: Presents [Roll a Monkey](https://www.roblox.com/games/118684149900383/Roll-a-Monkey-RNG), out now on Roblox, with pictures of the game and a mini roll machine to try.
 	•	Studio: Virtualize Studios, the Roblox studio I run with one other developer, and the Discord bot we built.
 	•	Translation: A showcase of my localization work, the languages I translate into, and what clients say.
 	•	YouTube: A timeline of my growth and milestones from producing Shorts and running channels.
