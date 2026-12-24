@@ -37,7 +37,7 @@ Special care was taken for the mobile navigation and timeline so that content re
 If you’d like to explore or modify this project locally:
 	1.	Clone the repository
 
-git clone https://github.com/nrvvv/ener-portfolio.git
+git clone https://github.com/nr6v/ener-portfolio.git
 
 
 	2.	Navigate into the folder
