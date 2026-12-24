@@ -13,12 +13,13 @@ Designed entirely from scratch, the goal was to make it intuitive — just by sc
 
 ## 🏗️ Structure
 
-This website is structured into 5 main parts:
-	•	Home Page: Features an interactive starfield hover effect that creates a dynamic first impression and sets the visual tone for the site.
-	•	YouTube Journey: A timeline-style section that explains my growth, milestones, and lessons from producing Shorts and running channels.
-	•	Translation: A showcase of my localization work, languages I translate into, and notable projects/collaborations.
-	•	Coding: Highlights my coding projects, university work, and links to my developer profiles.
-	•	Contact: Easy ways to reach me — CV, LinkedIn, and an email link for commissions or collaborations.
+This website is structured into 6 main parts:
+	•	Home: Introduces who I am, with key numbers and an interactive starfield that follows the mouse.
+	•	Game: Presents Roll a Monkey, the Roblox game I am building with one other developer (coming soon), with a mini roll machine to try.
+	•	Translation: A showcase of my localization work, the languages I translate into, and what clients say.
+	•	YouTube: A timeline of my growth and milestones from producing Shorts and running channels.
+	•	Code: My studies, programming skills, languages and projects.
+	•	Contact: Easy ways to reach me: email, CV, LinkedIn and GitHub.
 
 
 ## 📱 Responsiveness

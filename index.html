@@ -1,300 +1,285 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ener Erdogan | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" type="image/x-icon" href="favicon.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Manrope:wght@200..800&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-  <meta property="og:title" content="Ener Erdogan | Portfolio">
-  <meta property="og:description" content="Explore my projects, YouTube journey, translations, and coding work — all designed from scratch.">
-  <meta property="og:image" content="https://nrvvv.github.io/ener-portfolio/favicon.png">
-  <meta property="og:url" content="https://nrvvv.github.io/ener-portfolio/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Ener Erdogan | Portfolio">
-  <meta name="title" content="Ener Erdogan | Portfolio">
-  <meta name="description" content="Personal portfolio of Ener Erdogan — content creator, translator, and developer. Discover my projects, experiences, and skills.">
-  <meta name="keywords" content="Ener Erdogan, portfolio, web developer, translator, YouTube, projects, Belgium">
+  <meta name="description" content="Ener Erdogan, computer science student in Brussels. Building the Roblox game Roll a Monkey, translating games into French and Turkish, and creating on YouTube.">
   <meta name="author" content="Ener Erdogan">
   <meta name="robots" content="index, follow">
-  <body> 
-  <!-- Navigation -->
-  <header>
-    <nav class="navbar">
-      <div class="logo">ENER ERDOGAN</div>
+  <meta name="theme-color" content="#05070d">
+  <link rel="canonical" href="https://nrvvv.github.io/ener-portfolio/">
 
-      <!-- Burger icon -->
-      <div class="burger" id="burger">
-        <i class="fa-solid fa-bars"></i>
-      </div>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ener Erdogan | Portfolio">
+  <meta property="og:title" content="Ener Erdogan | Portfolio">
+  <meta property="og:description" content="Computer science student, Roblox game developer and French/Turkish game translator.">
+  <meta property="og:url" content="https://nrvvv.github.io/ener-portfolio/">
+  <meta property="og:image" content="https://nrvvv.github.io/ener-portfolio/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#youtube">YouTube</a></li>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@400;500;600;700&family=Zalando+Sans+Expanded:wght@700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Icons used on the page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zM3.5 7l8.500 6.500L20.500 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.980 3.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5zM3 9.750h4V21H3zM9.500 9.750h3.800v1.540h.05c.53-.95 1.830-1.950 3.760-1.950 4.020 0 4.760 2.500 4.760 5.750V21h-4v-5.240c0-1.250-.02-2.860-1.800-2.860-1.800 0-2.080 1.360-2.080 2.770V21h-4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.160 19.490c.5.090.68-.22.68-.48v-1.700c-2.780.6-3.370-1.340-3.370-1.340-.45-1.160-1.110-1.470-1.110-1.470-.91-.62.07-.6.07-.6 1 .07 1.530 1.030 1.530 1.030.89 1.530 2.340 1.090 2.910.83.09-.65.35-1.090.63-1.340-2.220-.25-4.550-1.110-4.550-4.940 0-1.090.39-1.980 1.030-2.680-.1-.25-.45-1.270.1-2.640 0 0 .84-.27 2.750 1.020a9.560 9.560 0 0 1 5 0c1.910-1.290 2.750-1.020 2.750-1.020.55 1.370.2 2.390.1 2.640.64.7 1.030 1.590 1.030 2.680 0 3.840-2.340 4.690-4.570 4.930.36.31.68.92.68 1.850v2.750c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#home">ENER ERDOGAN</a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="#game">Game</a></li>
         <li><a href="#translation">Translation</a></li>
-        <li><a href="#coding">Coding</a></li>
+        <li><a href="#youtube">YouTube</a></li>
+        <li><a href="#coding">Code</a></li>
         <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+        <li><a class="menu-cv" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">My CV <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+      </ul>
+    </nav>
   </header>
 
-  <!-- Home Section -->
-  <section id="home" class="hero hidden">
-    <canvas id="starfield"></canvas> <!-- Add this -->
-    <div class="hero-content">
-      <h1 class="hidden">ENER ERDOGAN</h1>
-      <p class="hidden">Translator · YouTuber · Computer Science Student</p>
-      <a href="#youtube" class="scroll-down hidden">↓ Scroll to discover</a>
-    </div>
-  </section>
+  <main id="main">
 
-  <!-- YouTube Journey Section -->
-  <section id="youtube" class="youtube-section">
-    <div class="container">
-      <h2 class="hidden">My YouTube Journey</h2>
-      <p class="intro hidden">
-        From launching my first channel to reaching a combined total of over <strong>250,000 subscribers</strong>,
-        my YouTube journey taught me creativity, consistency, and the power of community across multiple audiences.
-      </p>
-
-      <div class="timeline">
-        <div class="timeline-item hidden">
-          <div class="year">July of 2024</div>
-          <div class="details">
-            <h3>Started My First Channel (English)</h3>
-            <p>I began creating daily Shorts about viral and relatable stories, blending humor and storytelling.
-               Within weeks, my videos started gaining traction in the English-speaking community.</p>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <canvas id="starfield" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Ener<br>Erdogan</h1>
+          <p class="lead">Computer science student in Brussels. I build Roblox games, translate them into French and Turkish, and grew YouTube channels to 250K+ subscribers.</p>
+          <div class="actions">
+            <a class="button button-main" href="#game">See my new game</a>
+            <a class="button" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">Open my CV <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
           </div>
         </div>
 
-        <div class="timeline-item hidden">
-          <div class="year">October of 2024</div>
-          <div class="details">
-            <h3>Reached 100K Subscribers & Started Second Channel (French)</h3>
-            <p>Just three months after launching, my first channel surpassed <strong>100K subscribers</strong>.
-               Around the same time, I launched a French channel — a first in its niche — and quickly grew to
-               <strong>80K subscribers</strong> in a month, becoming a standout creator in the French Shorts community.</p>
+        <a class="hero-card" href="#game">
+          <img src="images/game/collection.webp" width="1280" height="720" alt="Roll a Monkey key art: a row of monkeys from a plain brown one to the rarest, on a rainbow pedestal" fetchpriority="high">
+          <span class="hero-card-bar">
+            <img src="images/game/icon.webp" width="256" height="256" alt="">
+            <span><strong>Roll a Monkey</strong><small>Coming soon on Roblox</small></span>
+          </span>
+        </a>
+      </div>
+
+      <dl class="wrap stats">
+        <div><dt>visits on games I helped translate</dt><dd>3B+</dd></div>
+        <div><dt>YouTube subscribers combined</dt><dd>250K+</dd></div>
+        <div><dt>years translating games</dt><dd>4+</dd></div>
+        <div><dt>Roblox projects as team lead</dt><dd>3</dd></div>
+      </dl>
+    </section>
+
+    <!-- Roblox game -->
+    <section id="game" class="game">
+      <div class="wrap">
+        <div class="game-head reveal">
+          <img class="game-icon" src="images/game/icon.webp" width="256" height="256" alt="Roll a Monkey game icon">
+          <div>
+            <p class="soon">Coming soon on Roblox</p>
+            <h2>Roll a Monkey</h2>
           </div>
         </div>
 
-        <div class="timeline-item hidden">
-          <div class="year">November of 2024</div>
-          <div class="details">
-            <h3>Sold Both Channels — 250K Total Subscribers</h3>
-            <p>After reaching a combined network of <strong>250K subscribers</strong> and over 5 million total views,
-               I sold both channels to focus on new creative and technical projects, marking the end of one journey
-               and the start of another.</p>
+        <div class="game-intro reveal">
+          <p class="lead">My own Roblox game, built with one other developer since September 2026. Open crates, roll for rare monkeys, and put them to work earning bananas in your yard.</p>
+          <div>
+            <p>It builds on what I learned from leading a team on three Roblox projects since 2022, where I handled planning, building and task management.</p>
+            <ul class="chips" aria-label="Made with">
+              <li>Roblox Studio</li><li>Luau</li><li>Blender</li><li>Figma</li>
+            </ul>
           </div>
         </div>
-      </div>
 
-      <div class="trophy hidden">
-        <img src="Youtube_trophy.jpg" alt="YouTube Silver Play Button">
-        <p class="caption">My 100K YouTube Silver Play Button</p>
-      </div>
-    </div>
-  </section>
+        <ul class="features">
+          <li class="reveal"><img src="images/game/roll.webp" width="960" height="540" loading="lazy" alt="A reel of monkeys slowing down on the rarest one"><h3>Roll for rare monkeys</h3><p>Every crate spins a reel. The rarest monkey of all is a 1 in a decillion roll.</p></li>
+          <li class="reveal"><img src="images/game/vault.webp" width="960" height="540" loading="lazy" alt="A golden crate glowing inside a neon vault"><h3>Age crates in the vault</h3><p>Be patient: a crate left for 24 hours opens with ten times the luck.</p></li>
+          <li class="reveal"><img src="images/game/islands.webp" width="960" height="540" loading="lazy" alt="Four islands linked by a golden path"><h3>Unlock new islands</h3><p>Bamboo Forest, Volcano and Sky Island open up as you progress.</p></li>
+          <li class="reveal"><img src="images/game/boss.webp" width="960" height="540" loading="lazy" alt="A player throwing a crystal at the Magma King boss"><h3>Fight island bosses</h3><p>Take on bosses like the Magma King to win an exclusive monkey.</p></li>
+          <li class="reveal"><img src="images/game/merge.webp" width="960" height="540" loading="lazy" alt="Three samurai monkeys merging into one with five stars"><h3>Merge your doubles</h3><p>Three matching monkeys become a stronger one, up to five stars.</p></li>
+          <li class="reveal"><img src="images/game/eclipse.webp" width="960" height="540" loading="lazy" alt="A dark monkey in front of a purple eclipse"><h3>Watch the weather</h3><p>Rare weather, like an eclipse, turns monkeys into far more valuable mutations.</p></li>
+        </ul>
 
-  <!-- Translation Section -->
-  <section id="translation" class="translation-section">
-    <div class="container">
-      <h2 class="hidden">Translation & Localization</h2>
-      <p class="intro hidden">
-        As a <strong>French & Turkish game translator</strong> with over <strong>4 years of experience</strong>,
-        I’ve contributed to projects with more than <strong>3 billion total visits</strong> on Roblox.
-        My work focuses on cultural accuracy, tone, and immersion.
-      </p>
-
-      <div class="translation-grid">
-        <div class="about hidden">
-          <h3>About Me</h3>
-          <ul>
-            <li>🌍 4+ Years of Experience</li>
-            <li>🇫🇷 Native French — 🇹🇷 Native Turkish — 🇬🇧 C1 Certified English</li>
-            <li>🎓 IELTS & Cambridge C1 Certified</li>
-            <li>⚡ Fast, accurate, and detail-oriented work</li>
-          </ul>
-        </div>
-
-        <div class="stats hidden">
-          <h3>Why These Languages?</h3>
-          <p>
-            Turkish and French are both major gaming markets — with over
-            <strong>4.43% of Roblox players from Turkey</strong> and
-            <strong>10M+ French speakers</strong> across Canada and Europe.
-          </p>
-          <p>
-            By translating into both, I reach two vibrant communities with high engagement and creative passion.
-          </p>
+        <div class="roller reveal" id="roller" hidden>
+          <div class="roller-head">
+            <h3>Try a roll</h3>
+            <p>A tiny version made for this page, with 12 monkeys from the game.</p>
+          </div>
+          <div class="reel" id="reel" aria-hidden="true"><div class="reel-strip" id="reel-strip"></div></div>
+          <div class="roller-foot">
+            <button class="button button-roll" id="roll-button" type="button">Roll a monkey</button>
+            <p id="roll-result" class="roll-result" role="status" aria-live="polite">Who will you get?</p>
+          </div>
+          <ul class="collection" id="collection" aria-label="Monkeys you have found"></ul>
         </div>
       </div>
+    </section>
 
-      <div class="dedication hidden">
-        <h3>Dedication</h3>
-        <p>
-          When I take on a commission, I am always prepared and determined to give it my all.
-          I work extremely hard to make sure I deliver a good result, and in good time for the client.
-          I cater to my employer’s needs when it comes to suggestions, and I always make time to
-          communicate with them so I can listen to feedback and continuously improve the final product.
-        </p>
-      </div>
+    <!-- Translation -->
+    <section id="translation" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Game translation</h2>
+          <p class="lead">I translate Roblox games from English into French and Turkish. In over four years, I've worked on games with more than 3 billion visits in total.</p>
+        </div>
 
-      <div class="projects hidden">
-        <h3>Past Experiences</h3>
-        <div class="project-cards-grid">
-          <a href="https://www.roblox.com/games/8554378337/UPD-Weapon-Fighting-Simulator" target="_blank" class="project-card hidden">
-            <img src="roblox_icons/wps.webp" alt="Weapon Fighting Simulator">
-            <h4>Weapon Fighting Simulator</h4>
-            <p><strong>600M+ Visits</strong> | Translated ~8,000 Strings</p>
-            <p><em>Lightning Dragon Studio</em></p>
-          </a>
+        <ul class="games">
+          <li class="reveal"><a href="https://www.roblox.com/games/7896264844/Find-the-Markers-320" target="_blank" rel="noopener"><img src="roblox_icons/ftm.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Find the Markers</strong><small>Markers Epic Memers</small><small>~1,500 strings</small></span><b>1B+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/171391948/Sides-Vehicle-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/vsim.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Vehicle Simulator</strong><small>Summit Studio Games</small><small>Turkish localization</small></span><b>650M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/8554378337/UPD-Weapon-Fighting-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/wps.webp" width="256" height="256" loading="lazy" alt=""><span class="games-text"><strong>Weapon Fighting Simulator</strong><small>Lightning Dragon Studio</small><small>~8,000 strings</small></span><b>600M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/16721806812/Tongue-Battles" target="_blank" rel="noopener"><img src="roblox_icons/tb.webp" width="256" height="256" loading="lazy" alt=""><span class="games-text"><strong>Tongue Battles</strong><small>Lightning Dragon Studio</small><small>~2,000 strings</small></span><b>250M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/7993293100/Tsunami-Game" target="_blank" rel="noopener"><img src="roblox_icons/tg.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Tsunami Game</strong><small>Virtual Valley Games</small><small>~2,000 strings</small></span><b>250M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/12701714080/Clicker-Mining-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/cms.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Clicker Mining Simulator</strong><small>Lightning Dragon Studio</small><small>~3,000 strings</small></span><b>150M+<small>visits</small></b></a></li>
+        </ul>
 
-          <a href="https://www.roblox.com/games/12701714080/Clicker-Mining-Simulator" target="_blank" class="project-card hidden">
-            <img src="roblox_icons/cms.webp" alt="Clicker Mining Simulator">
-            <h4>Clicker Mining Simulator</h4>
-            <p><strong>150M+ Visits</strong> | Translated ~3,000 Strings</p>
-            <p><em>Lightning Dragon Studio</em></p>
-          </a>
-          
-          <a href="https://www.roblox.com/games/16721806812/Tongue-Battles" target="_blank" class="project-card hidden">
-            <img src="roblox_icons/tb.webp" alt="Tongue Battles">
-            <h4>Tongue Battles</h4>
-            <p><strong>250M+ Visits</strong> | Translated ~2,000 Strings</p>
-            <p><em>Lightning Dragon Studio</em></p>
-          </a>
-          
-          <a href="https://www.roblox.com/games/7896264844/Find-the-Markers-320" target="_blank" class="project-card hidden">
-            <img src="roblox_icons/ftm.webp" alt="Find the Markers">
-            <h4>Find the Markers</h4>
-            <p><strong>1B+ Visits</strong> | Translated ~1,500 Strings</p>
-            <p><em>Markers Epic Memers</em></p>
-          </a>
+        <div class="two-col reveal">
+          <div>
+            <h3>Why French and Turkish?</h3>
+            <p>Both are major gaming markets: over 4.43% of Roblox players are from Turkey, and there are 10M+ French speakers across Canada and Europe. Translating into both reaches two active, creative communities.</p>
+          </div>
+          <div>
+            <h3>How I work</h3>
+            <p>I care about cultural accuracy, tone and immersion, not just the words. I deliver on time, stay in touch with the client, and keep improving the text with their feedback.</p>
+          </div>
+        </div>
 
-          <a href="https://www.roblox.com/games/171391948/Sides-Vehicle-Simulator" target="_blank" class="project-card hidden">
-            <img src="roblox_icons/vsim.webp" alt="Vehicle Simulator">
-            <h4>Vehicle Simulator</h4>
-            <p><strong>650M+ Visits</strong> | Turkish Localization</p>
-            <p><em>Summit Studio Games</em></p>
-          </a>
-
-          <a href="https://www.roblox.com/games/7993293100/Tsunami-Game" target="_blank" class="project-card hidden">
-            <img src="roblox_icons/tg.webp" alt="Tsunami Game">
-            <h4>Tsunami Game</h4>
-            <p><strong>250M+ Visits</strong> | Translated ~2,000 Strings</p>
-            <p><em>Virtual Valley Games</em></p>
-          </a>
+        <h3 class="quotes-title reveal">What clients say</h3>
+        <div class="quotes">
+          <figure class="reveal">
+            <blockquote>Ener translated Weapon Fighting Simulator, Clicker Mining Simulator and Tongue Battles into French. I cannot recommend his services enough — he did great work and kept proofreading to ensure we had the best result possible. If you are in need of quality translations, look no further than Ener.</blockquote>
+            <figcaption><strong>TkSea</strong>Owner of Lightning Dragon Studios</figcaption>
+          </figure>
+          <figure class="reveal">
+            <blockquote>Ener translated Find the Markers into French with impressive accuracy and attention to detail. He was professional, and efficient throughout the entire project. I’d absolutely recommend Ener to anyone looking for a reliable and talented translator.</blockquote>
+            <figcaption><strong>qCosmo</strong>Owner of Markers Epic Memers</figcaption>
+          </figure>
+          <figure class="reveal">
+            <blockquote>Ener handled the Turkish localization of Vehicle Simulator flawlessly. He was committed to maintaining the authenticity of the game’s experience for Turkish players. The quality of his work exceeded our expectations, and his professionalism made collaboration easier. I wouldn’t hesitate to work with him again.</blockquote>
+            <figcaption><strong>Simbuilder</strong>Owner of Summit Studio Games</figcaption>
+          </figure>
         </div>
       </div>
+    </section>
 
-      <div class="testimonials hidden">
-        <h3>What Clients Say</h3>
+    <!-- YouTube -->
+    <section id="youtube" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>My YouTube journey</h2>
+          <p class="lead">Two channels, two languages and over 250,000 subscribers combined, in about five months.</p>
+        </div>
 
-        <blockquote class="hidden">
-          "Ener translated Weapon Fighting Simulator, Clicker Mining Simulator and Tongue Battles into French.
-           I cannot recommend his services enough — he did great work and kept proofreading to ensure
-           we had the best result possible. If you are in need of quality translations, look no further than Ener.”<br>
-          <span>— TkSea | Owner of Lightning Dragon Studios</span>
-        </blockquote>
-
-        <blockquote class="hidden">
-          "Ener translated Find the Markers into French with impressive accuracy and attention to detail.
-          He was professional, and efficient throughout the entire project.
-          I’d absolutely recommend Ener to anyone looking for a reliable and talented translator.”<br>
-          <span>— qCosmo | Owner of Markers Epic Memers</span>
-        </blockquote>
-
-        <blockquote class="hidden">
-          "Ener handled the Turkish localization of Vehicle Simulator flawlessly.
-          He was committed to maintaining the authenticity of the game’s experience for Turkish players. 
-          The quality of his work exceeded our expectations, and his professionalism
-          made collaboration easier. I wouldn’t hesitate to work with him again.”<br>
-          <span>— Simbuilder | Owner of Summit Studio Games</span>
-        </blockquote>
+        <div class="youtube-grid">
+          <ol class="timeline">
+            <li class="reveal">
+              <time datetime="2024-07">July 2024</time>
+              <h3>Started my first channel, in English</h3>
+              <p>I began posting daily Shorts about viral and relatable stories, blending humor and storytelling. Within weeks, the videos were gaining traction in the English-speaking community.</p>
+            </li>
+            <li class="reveal">
+              <time datetime="2024-10">October 2024</time>
+              <h3>Passed 100K and started a French channel</h3>
+              <p>Three months in, the first channel passed <strong>100K subscribers</strong>. The French channel, a first in its niche, grew to <strong>80K subscribers</strong> in a month.</p>
+            </li>
+            <li class="reveal">
+              <time datetime="2024-11">November 2024</time>
+              <h3>Sold both channels</h3>
+              <p>With <strong>250K subscribers</strong> combined and over 5 million total views, I sold both channels to focus on new creative and technical projects.</p>
+            </li>
+          </ol>
+          <figure class="trophy reveal">
+            <img src="images/youtube-play-button.webp" width="1200" height="704" loading="lazy" alt="YouTube Silver Play Button award">
+            <figcaption>My Silver Play Button, for 100,000 subscribers</figcaption>
+          </figure>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Coding Projects Section -->
-  <section id="coding" class="coding-section">
-    <div class="container">
-      <h2 class="hidden">My Coding Projects</h2>
-      <p class="intro hidden">
-        I’m currently studying <strong>Computer Science at UCLouvain</strong> and working on building new web and software projects.  
-        Here are my coding profiles — projects coming soon!
-      </p>
+    <!-- Code -->
+    <section id="coding" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Code and studies</h2>
+          <p class="lead">I'm studying for a BSc in Computer Science, specializing in application development, at Haute École Léonard de Vinci in Brussels.</p>
+        </div>
 
-      <div class="profiles">
-        <a href="https://github.com/nrvvv" target="_blank" class="profile-card hidden">
-          <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo">
-          <h3>GitHub</h3>
-          <p>View my public profile</p>
-        </a>
+        <div class="skills-grid">
+          <div class="reveal">
+            <h3>Programming</h3>
+            <ul class="levels">
+              <li><span>Java</span><i data-level="3"></i><em>Advanced</em></li>
+              <li><span>Python</span><i data-level="3"></i><em>Advanced</em></li>
+              <li><span>SQL</span><i data-level="2"></i><em>Intermediate</em></li>
+              <li><span>HTML/CSS</span><i data-level="2"></i><em>Intermediate</em></li>
+              <li><span>JavaScript</span><i data-level="2"></i><em>Intermediate</em></li>
+              <li><span>LaTeX</span><i data-level="1"></i><em>Beginner</em></li>
+            </ul>
+            <p class="tools">Tools: Flask, Git, IntelliJ, SQLite, Roblox Studio</p>
+          </div>
+          <div class="reveal">
+            <h3>Languages</h3>
+            <ul class="levels levels-plain">
+              <li><span>French</span><em>Native</em></li>
+              <li><span>Turkish</span><em>Native</em></li>
+              <li><span>English</span><em>C1, IELTS and Cambridge certified</em></li>
+              <li><span>German</span><em>A2</em></li>
+              <li><span>Slovak</span><em>A2</em></li>
+              <li><span>Dutch</span><em>A1</em></li>
+            </ul>
+          </div>
+        </div>
 
-        <a href="https://forge.uclouvain.be/BahattinErdogan" target="_blank" class="profile-card hidden">
-          <img src="https://about.gitlab.com/images/press/logo/png/gitlab-icon-rgb.png" alt="GitLab Logo">
-          <h3>UCLouvain GitLab</h3>
-          <p>University projects (coming soon)</p>
-        </a>
+        <ul class="projects">
+          <li class="reveal"><a href="#game"><h3>Roll a Monkey</h3><p>A Roblox game about rolling for rare monkeys. In development, coming soon.</p><span>See the game</span></a></li>
+          <li class="reveal"><a href="https://github.com/nrvvv/ener-portfolio" target="_blank" rel="noopener"><h3>This website</h3><p>Plain HTML, CSS and JavaScript, with no framework or template.</p><span>View the code <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></li>
+          <li class="reveal"><a href="https://github.com/nrvvv/jewelry-showcase" target="_blank" rel="noopener"><h3>Jewelry showcase</h3><p>A simple shop-style website for presenting jewelry.</p><span>View the code <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></li>
+        </ul>
       </div>
+    </section>
 
-      <div class="coming-soon hidden">
-        <p>🚧 Exciting projects in progress — stay tuned! 🚧</p>
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="wrap reveal">
+        <h2>Get in touch</h2>
+        <p class="lead">For a translation, a collaboration or a question about the game, email me at</p>
+        <p class="email"><a href="mailto:ener.erdogan@gmail.com">ener.erdogan@gmail.com</a></p>
+        <div class="actions">
+          <button class="button button-main" id="copy-email" type="button" hidden>Copy email</button>
+          <a class="button" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> My CV</a>
+          <a class="button" href="https://www.linkedin.com/in/ener-erdogan-44b0592a6/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
+          <a class="button" href="https://github.com/nrvvv" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <h2 class="hidden">Contact Me</h2>
-      <p class="intro hidden">
-        Feel free to reach out for collaborations, projects, or just to say hi! 
-        You can download my CV, view my LinkedIn, or send me a message directly.
-      </p>
-
-      <div class="contact-links">
-        <a href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf" class="contact-card hidden">
-          <i class="fa-solid fa-file-lines"></i> My CV
-        </a>
-        <a href="https://www.linkedin.com/in/ener-erdogan-44b0592a6/" target="_blank" class="contact-card hidden">
-          <i class="fa-brands fa-linkedin"></i> LinkedIn
-        </a>
-        <a href="mailto:ener.erdogan@gmail.com" class="contact-card hidden">
-          <i class="fa-solid fa-envelope"></i> Email Me
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer hidden">
-    <canvas id="binaryCanvas"></canvas>
-    <div class="footer-container">
-      <p class="footer-text hidden">© 2025 Ener Erdogan. All rights reserved.</p>
-      
-      <div class="footer-links hidden">
-        <a href="#home">Home</a>
-        <a href="#youtube">YouTube</a>
-        <a href="#translation">Translation</a>
-        <a href="#coding">Coding</a>
-        <a href="#contact">Contact</a>
-      </div>
-
-      <p class="footer-socials hidden">
-        Connect: 
-        <a href="https://www.linkedin.com/in/ener-erdogan-44b0592a6/" target="_blank">LinkedIn</a> | 
-        <a href="mailto:ener.erdogan@gmail.com">Email</a>
-      </p>
+  <footer class="footer">
+    <canvas id="binaryCanvas" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Ener Erdogan</p>
+      <p><a href="#home">Back to top</a></p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
-
+  <script src="script.js?v=2" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
