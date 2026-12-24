@@ -3,52 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Ener Erdogan | Portfolio</title>
-  <meta name="description" content="Ener Erdogan makes Roblox games at Virtualize Studios, translates games into French and Turkish, and studies computer science in Brussels.">
+  <meta name="description" content="Ener Erdogan, computer science student in Brussels. Building the Roblox game Roll a Monkey, translating games into French and Turkish, and creating on YouTube.">
   <meta name="author" content="Ener Erdogan">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05070d">
   <link rel="canonical" href="https://nrvvv.github.io/ener-portfolio/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ener Erdogan | Portfolio">
   <meta property="og:title" content="Ener Erdogan | Portfolio">
-  <meta property="og:description" content="Roblox games at Virtualize Studios, and game translation into French and Turkish.">
+  <meta property="og:description" content="Computer science student, Roblox game developer and French/Turkish game translator.">
   <meta property="og:url" content="https://nrvvv.github.io/ener-portfolio/">
-  <meta property="og:image" content="https://nrvvv.github.io/ener-portfolio/images/share.jpg?v=3">
+  <meta property="og:image" content="https://nrvvv.github.io/ener-portfolio/images/share.jpg?v=5">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="preload" href="fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="script.js?v=3" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@400;500;600;700&family=Zalando+Sans+Expanded:wght@700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="script.js?v=5" defer></script>
 </head>
 <body>
 
+  <!-- Icons used on the page -->
   <svg class="symbols" aria-hidden="true" focusable="false">
-    <symbol id="star" viewBox="-1 -1 2 2"><path fill="currentColor" d="M0-1Q.1-.1 1 0 .1.1 0 1-.1.1-1 0-.1-.1 0-1Z"/></symbol>
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zM3.5 7l8.500 6.500L20.500 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.980 3.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5zM3 9.750h4V21H3zM9.500 9.750h3.800v1.540h.05c.53-.95 1.830-1.950 3.760-1.950 4.020 0 4.760 2.500 4.760 5.750V21h-4v-5.240c0-1.250-.02-2.860-1.800-2.860-1.800 0-2.080 1.360-2.080 2.770V21h-4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.160 19.490c.5.090.68-.22.68-.48v-1.700c-2.780.6-3.370-1.340-3.370-1.340-.45-1.160-1.110-1.470-1.110-1.470-.91-.62.07-.6.07-.6 1 .07 1.530 1.030 1.530 1.030.89 1.530 2.340 1.090 2.910.83.09-.65.35-1.090.63-1.340-2.220-.25-4.550-1.110-4.550-4.940 0-1.090.39-1.980 1.030-2.680-.1-.25-.45-1.270.1-2.640 0 0 .84-.27 2.750 1.020a9.560 9.560 0 0 1 5 0c1.910-1.290 2.750-1.020 2.750-1.020.55 1.370.2 2.390.1 2.640.64.7 1.030 1.590 1.030 2.680 0 3.840-2.340 4.690-4.570 4.930.36.31.68.92.68 1.850v2.750c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </svg>
 
   <a class="skip" href="#main">Skip to content</a>
+  <canvas id="starfield" aria-hidden="true"></canvas>
 
-  <header class="top">
-    <nav class="wrap nav" aria-label="Main">
-      <a class="brand" href="#home">Ener Erdogan</a>
-      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#home">ENER ERDOGAN</a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
       <ul class="menu" id="menu">
-        <li><a href="#studio">Studio</a></li>
         <li><a href="#game">Game</a></li>
-        <li><a href="#bots">Bots</a></li>
+        <li><a href="#studio">Studio</a></li>
         <li><a href="#translation">Translation</a></li>
         <li><a href="#youtube">YouTube</a></li>
-        <li><a href="#coding">Studies</a></li>
+        <li><a href="#coding">Code</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a class="menu-cv" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">My CV</a></li>
+        <li><a class="menu-cv" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">My CV <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></li>
       </ul>
     </nav>
   </header>
@@ -56,269 +66,276 @@
   <main id="main">
 
     <!-- Home -->
-    <section id="home" class="hero blueprint">
+    <section id="home" class="hero">
       <div class="wrap hero-grid">
-        <div class="hero-text">
-          <h1>Ener Erdogan</h1>
-          <p class="lead">I make Roblox games and the tools around them, and I translate games into French and Turkish. I also study computer science in Brussels.</p>
-          <p class="links">
-            <a class="button" href="#game">See Roll a Monkey</a>
-            <a class="link" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">Open my CV</a>
-          </p>
+        <div class="hero-text" id="hero-text">
+          <h1>Ener<br>Erdogan</h1>
+          <p class="lead">Computer science student in Brussels. I build Roblox games, translate them into French and Turkish, and grew YouTube channels to 250K+ subscribers.</p>
+          <div class="actions">
+            <a class="button button-main" href="#game">See my new game</a>
+            <a class="button" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">Open my CV <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
         </div>
-        <div class="hero-art">
-          <img src="images/bongo-builder.webp" width="1100" height="1064" fetchpriority="high" alt="Bongo, a blocky monkey in a yellow builder's helmet, holding up a hammer">
-          <svg class="star star-a" aria-hidden="true"><use href="#star"/></svg>
-          <svg class="star star-b" aria-hidden="true"><use href="#star"/></svg>
-          <svg class="star star-c" aria-hidden="true"><use href="#star"/></svg>
-        </div>
+
+        <a class="hero-card" id="hero-card" href="#game">
+          <img src="images/thumbs/collection.webp" width="1280" height="720" alt="Roll a Monkey key art: a row of monkeys from a plain brown one to the rarest, on a rainbow pedestal" fetchpriority="high">
+          <span class="hero-card-bar">
+            <img src="images/game/roll-a-monkey.webp" width="900" height="900" alt="">
+            <span><strong>Roll a Monkey</strong><small>Coming soon on Roblox</small></span>
+          </span>
+        </a>
       </div>
+
+      <dl class="wrap stats">
+        <div><dt>visits on games I helped translate</dt><dd>3B+</dd></div>
+        <div><dt>YouTube subscribers combined</dt><dd>250K+</dd></div>
+        <div><dt>years translating games</dt><dd>4+</dd></div>
+        <div><dt>Roblox projects as team lead</dt><dd>3</dd></div>
+      </dl>
     </section>
 
-    <!-- Studio -->
-    <section id="studio" class="studio">
-      <div class="wrap studio-grid">
-        <img src="images/virtualize-studios.webp" width="655" height="534" loading="lazy" alt="Virtualize Studios logo: a white handwritten v with three stars">
-        <div>
-          <h2>Virtualize Studios</h2>
-          <p class="lead">Our Roblox studio: me and one other developer. Roll a Monkey is the game we're about to release, and it won't be the last. More projects are on the way.</p>
-          <p>I've led a team on three Roblox projects since 2022, taking care of the planning, the building and who does what. That experience went straight into this studio.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Roll a Monkey -->
+    <!-- Roblox game -->
     <section id="game" class="game">
       <div class="wrap">
-        <div class="game-intro">
-          <img class="game-icon" src="images/game/roll-a-monkey.webp" width="900" height="900" loading="lazy" alt="Roll a Monkey icon: three rare monkeys on a floating island under northern lights">
+        <div class="game-head reveal">
+          <img class="game-icon" src="images/game/roll-a-monkey.webp" width="900" height="900" alt="Roll a Monkey game icon">
           <div>
-            <h2>Roll a Monkey</h2>
-            <p class="lead">Open crates, roll for rare monkeys, and let them earn bananas in your yard while you chase the next one.</p>
-            <p>We've been building it since September 2026, in Roblox Studio with Luau, Blender and Figma.</p>
             <p class="soon">Coming soon on Roblox</p>
+            <h2>Roll a Monkey</h2>
           </div>
         </div>
 
-        <div class="viewer" id="viewer">
-          <div class="viewer-main">
-            <img id="viewer-image" src="images/thumbs/collection.webp" width="1280" height="720" loading="lazy" alt="300+ monkeys">
-            <div class="viewer-foot">
-              <p id="viewer-text" aria-live="polite"><strong>300+ monkeys</strong> From the Basic Monkey, 1 in 2, up to Polaris, 1 in a decillion.</p>
-              <div class="viewer-buttons" id="viewer-buttons" hidden>
-                <button type="button" id="viewer-previous" aria-label="Previous picture"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-                <button type="button" id="viewer-next" aria-label="Next picture"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-              </div>
+        <div class="game-intro reveal">
+          <p class="lead">The first game from Virtualize Studios, in the works since September 2026. Open crates, roll for rare monkeys, and put them to work earning bananas in your yard.</p>
+          <div>
+            <p>It builds on what I learned from leading a team on three Roblox projects since 2022, where I handled planning, building and task management.</p>
+            <ul class="chips" aria-label="Made with">
+              <li>Roblox Studio</li><li>Luau</li><li>Blender</li><li>Figma</li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="wide" id="wide">
+          <img src="images/thumbs/day30.webp" width="1280" height="720" loading="lazy" alt="Day 1: one sad monkey in the rain. Day 30: a yard full of rare monkeys earning an octillion bananas a second">
+        </figure>
+
+        <ul class="features">
+          <li class="reveal"><img src="images/thumbs/reel.webp" width="1280" height="720" loading="lazy" alt="A reel of monkeys slowing down on the rarest one"><h3>Roll for rare monkeys</h3><p>Every crate spins a reel. The rarest monkey of all is a 1 in a decillion roll.</p></li>
+          <li class="reveal"><img src="images/thumbs/vault.webp" width="1280" height="720" loading="lazy" alt="A golden crate glowing inside a neon vault"><h3>Age crates in the vault</h3><p>Be patient: a crate left for 24 hours opens with ten times the luck.</p></li>
+          <li class="reveal"><img src="images/thumbs/islands.webp" width="1280" height="720" loading="lazy" alt="Four islands linked by a golden path"><h3>Unlock new islands</h3><p>Bamboo Forest, Volcano and Sky Island open up as you progress.</p></li>
+          <li class="reveal"><img src="images/thumbs/boss.webp" width="1280" height="720" loading="lazy" alt="A player throwing a crystal at the Magma King boss"><h3>Fight island bosses</h3><p>Take on bosses like the Magma King to win an exclusive monkey.</p></li>
+          <li class="reveal"><img src="images/thumbs/merge.webp" width="1280" height="720" loading="lazy" alt="Three samurai monkeys merging into one with five stars"><h3>Merge your doubles</h3><p>Three matching monkeys become a stronger one, up to five stars.</p></li>
+          <li class="reveal"><img src="images/thumbs/secret.webp" width="1280" height="720" loading="lazy" alt="Three glowing monkeys spinning into one secret monkey"><h3>Fuse a secret monkey</h3><p>Three monkeys fuse into a secret one that earns 8 times more.</p></li>
+        </ul>
+
+        <div class="gallery reveal" id="gallery">
+          <div class="gallery-head">
+            <h3>And a lot more</h3>
+            <div class="gallery-buttons" id="gallery-buttons" hidden>
+              <button type="button" id="gallery-previous" aria-label="Previous picture"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+              <button type="button" id="gallery-next" aria-label="Next picture"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
             </div>
           </div>
-          <ul class="viewer-thumbs" id="viewer-thumbs">
-            <li><a href="images/thumbs/collection.webp" aria-current="true" data-text="From the Basic Monkey, 1 in 2, up to Polaris, 1 in a decillion."><img src="images/thumbs/collection-small.webp" width="320" height="180" loading="lazy" alt="300+ monkeys"></a></li>
-            <li><a href="images/thumbs/reel.webp" data-text="Every crate spins a reel of monkeys until it stops on yours."><img src="images/thumbs/reel-small.webp" width="320" height="180" loading="lazy" alt="The roll"></a></li>
-            <li><a href="images/thumbs/badvsgood.webp" data-text="Everyone starts with a Basic Monkey. One lucky crate changes that."><img src="images/thumbs/badvsgood-small.webp" width="320" height="180" loading="lazy" alt="Starting small"></a></li>
-            <li><a href="images/thumbs/huge.webp" data-text="A rare size that earns 20 times more."><img src="images/thumbs/huge-small.webp" width="320" height="180" loading="lazy" alt="Huge monkeys"></a></li>
-            <li><a href="images/thumbs/vault.webp" data-text="Leave a crate to age for 24 hours and it opens with ten times the luck."><img src="images/thumbs/vault-small.webp" width="320" height="180" loading="lazy" alt="The vault"></a></li>
-            <li><a href="images/thumbs/rainbow.webp" data-text="Special weather can change a monkey. A Rainbow one earns 35 times more."><img src="images/thumbs/rainbow-small.webp" width="320" height="180" loading="lazy" alt="Mutations"></a></li>
-            <li><a href="images/thumbs/secret.webp" data-text="Three monkeys fuse into a secret one that earns 8 times more."><img src="images/thumbs/secret-small.webp" width="320" height="180" loading="lazy" alt="Secret monkeys"></a></li>
-            <li><a href="images/thumbs/boss.webp" data-text="Beat an island's boss, like the Magma King, to win an exclusive monkey."><img src="images/thumbs/boss-small.webp" width="320" height="180" loading="lazy" alt="Boss fights"></a></li>
-            <li><a href="images/thumbs/islands.webp" data-text="Rebirth to unlock the Bamboo Forest, the Volcano and the Sky Island."><img src="images/thumbs/islands-small.webp" width="320" height="180" loading="lazy" alt="Four islands"></a></li>
-            <li><a href="images/thumbs/friends.webp" data-text="Every friend you play with adds 10% luck, up to 50%."><img src="images/thumbs/friends-small.webp" width="320" height="180" loading="lazy" alt="Better with friends"></a></li>
-            <li><a href="images/thumbs/christmas.webp" data-text="Eight limited monkeys on a snowy version of the map."><img src="images/thumbs/christmas-small.webp" width="320" height="180" loading="lazy" alt="Christmas update"></a></li>
-            <li><a href="images/thumbs/eclipse.webp" data-text="Weather with a 1% chance, and monkeys that earn 100 times more."><img src="images/thumbs/eclipse-small.webp" width="320" height="180" loading="lazy" alt="The Eclipse"></a></li>
-            <li><a href="images/thumbs/clover.webp" data-text="Clovers multiply your luck, from double up to 32 times."><img src="images/thumbs/clover-small.webp" width="320" height="180" loading="lazy" alt="Lucky clovers"></a></li>
-            <li><a href="images/thumbs/merge.webp" data-text="Three copies become one stronger monkey, up to five stars."><img src="images/thumbs/merge-small.webp" width="320" height="180" loading="lazy" alt="Merging"></a></li>
-            <li><a href="images/thumbs/day30.webp" data-text="From one sad monkey in the rain to a yard full of rare ones."><img src="images/thumbs/day30-small.webp" width="320" height="180" loading="lazy" alt="Day 1 to day 30"></a></li>
+          <ul class="gallery-row" id="gallery-row" tabindex="0" aria-label="More pictures of the game">
+            <li><img src="images/thumbs/huge.webp" width="1280" height="720" loading="lazy" alt=""><p><strong>Huge monkeys.</strong> A rare size that earns 20 times more.</p></li>
+            <li><img src="images/thumbs/friends.webp" width="1280" height="720" loading="lazy" alt=""><p><strong>Better with friends.</strong> Every friend you play with adds 10% luck, up to 50%.</p></li>
+            <li><img src="images/thumbs/rainbow.webp" width="1280" height="720" loading="lazy" alt=""><p><strong>Mutations.</strong> A Rainbow monkey earns 35 times more.</p></li>
+            <li><img src="images/thumbs/clover.webp" width="1280" height="720" loading="lazy" alt=""><p><strong>Lucky clovers.</strong> They multiply your luck, from double up to 32 times.</p></li>
+            <li><img src="images/thumbs/christmas.webp" width="1280" height="720" loading="lazy" alt=""><p><strong>Christmas update.</strong> Eight limited monkeys on a snowy version of the map.</p></li>
+            <li><img src="images/thumbs/badvsgood.webp" width="1280" height="720" loading="lazy" alt=""><p><strong>Starting small.</strong> Everyone starts with a Basic Monkey. One lucky crate changes that.</p></li>
           </ul>
         </div>
 
-        <div class="roller" id="roller" hidden>
+        <div class="roller reveal" id="roller" hidden>
           <div class="roller-head">
-            <h3>Go on, try one</h3>
-            <p>A small version of the roll, made for this page. Can you find all 12?</p>
+            <h3>Try a roll</h3>
+            <p>A tiny version made for this page, with 12 monkeys from the game.</p>
           </div>
           <div class="reel" id="reel" aria-hidden="true"><div class="reel-strip" id="reel-strip"></div></div>
           <div class="roller-foot">
-            <button class="button" id="roll-button" type="button">Roll a monkey</button>
-            <p id="roll-result" class="roll-result" role="status">Who will you get?</p>
+            <button class="button button-roll" id="roll-button" type="button">Roll a monkey</button>
+            <p id="roll-result" class="roll-result" role="status" aria-live="polite">Who will you get?</p>
           </div>
           <ul class="collection" id="collection" aria-label="Monkeys you have found"></ul>
         </div>
       </div>
     </section>
 
-    <!-- Discord bots -->
-    <section id="bots" class="bots">
-      <div class="wrap bots-grid">
-        <div class="bots-art">
-          <img src="images/bongo-stats.webp" width="1100" height="1070" loading="lazy" alt="Bongo with big glasses and a robot antenna, pointing at a rising bar chart">
-        </div>
-        <div class="bots-text">
-          <h2>Our Discord bots</h2>
-          <p class="lead">We build the bots for our own Discord servers. This one tells us how far players get in the game, and where they stop.</p>
-          <p>The game sends it what happens every minute. We ask it a question in Discord and it answers with a report. I wrote it in Python, with discord.py and SQLite.</p>
-          <dl class="commands">
+    <!-- Studio and Discord bots -->
+    <section id="studio" class="section">
+      <div class="wrap">
+        <img class="studio-logo reveal" src="images/virtualize-studios.webp" width="655" height="534" loading="lazy" alt="Virtualize Studios logo">
+        <h2 class="reveal">Virtualize Studios</h2>
+        <p class="statement" id="statement">The Roblox studio I run with one other developer. Roll a Monkey is our first release, and it won't be the last game we make.</p>
+
+        <div class="bots">
+          <div class="reveal">
+            <h3>We build our own Discord bots too</h3>
+            <p>This one shows us how far players get in the game and where they stop. The game sends it what happens every minute, we ask it a question in Discord, and it answers with a report.</p>
+            <p>I wrote it in Python, with discord.py and SQLite.</p>
+          </div>
+          <dl class="commands reveal">
             <div><dt>/funnel</dt><dd>How many new players reach each step</dd></div>
             <div><dt>/times</dt><dd>How long each step takes them</dd></div>
             <div><dt>/dropoff</dt><dd>Where people stopped, and what blocked them</dd></div>
             <div><dt>/weekly</dt><dd>The week in one chart</dd></div>
           </dl>
-          <div class="server">
-            <img src="images/dev-server.webp" width="640" height="640" loading="lazy" alt="Development server icon: Bongo with a helmet and a hammer on a blueprint">
-            <p>And this is the icon of our development server, where the building happens.</p>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- Translation -->
-    <section id="translation" class="plain">
+    <section id="translation" class="section">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head reveal">
           <h2>Game translation</h2>
-          <p class="lead">I've been translating Roblox games from English into French and Turkish for more than four years. Together, they have over 3 billion visits.</p>
-          <p>I look after tone and culture, not only the words, and I keep improving a text with the client's feedback. French and Turkish are both spoken by big, active Roblox communities.</p>
+          <p class="lead">I translate Roblox games from English into French and Turkish. In over four years, I've worked on games with more than 3 billion visits in total.</p>
         </div>
 
-        <article class="client">
+        <ul class="games">
+          <li class="reveal"><a href="https://www.roblox.com/games/7896264844/Find-the-Markers-320" target="_blank" rel="noopener"><img src="roblox_icons/ftm.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Find the Markers</strong><small>Markers Epic Memers</small><small>~1,500 strings</small></span><b>1B+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/171391948/Sides-Vehicle-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/vsim.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Vehicle Simulator</strong><small>Summit Studio Games</small><small>Turkish localization</small></span><b>650M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/8554378337/UPD-Weapon-Fighting-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/wps.webp" width="256" height="256" loading="lazy" alt=""><span class="games-text"><strong>Weapon Fighting Simulator</strong><small>Lightning Dragon Studio</small><small>~8,000 strings</small></span><b>600M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/16721806812/Tongue-Battles" target="_blank" rel="noopener"><img src="roblox_icons/tb.webp" width="256" height="256" loading="lazy" alt=""><span class="games-text"><strong>Tongue Battles</strong><small>Lightning Dragon Studio</small><small>~2,000 strings</small></span><b>250M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/7993293100/Tsunami-Game" target="_blank" rel="noopener"><img src="roblox_icons/tg.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Tsunami Game</strong><small>Virtual Valley Games</small><small>~2,000 strings</small></span><b>250M+<small>visits</small></b></a></li>
+          <li class="reveal"><a href="https://www.roblox.com/games/12701714080/Clicker-Mining-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/cms.webp" width="512" height="512" loading="lazy" alt=""><span class="games-text"><strong>Clicker Mining Simulator</strong><small>Lightning Dragon Studio</small><small>~3,000 strings</small></span><b>150M+<small>visits</small></b></a></li>
+        </ul>
+
+        <div class="two-col reveal">
           <div>
-            <h3>Lightning Dragon Studio</h3>
-            <ul class="games">
-              <li><a href="https://www.roblox.com/games/8554378337/UPD-Weapon-Fighting-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/wps.webp" width="256" height="256" loading="lazy" alt=""><span><strong>Weapon Fighting Simulator</strong>600M+ visits, about 8,000 strings</span></a></li>
-              <li><a href="https://www.roblox.com/games/16721806812/Tongue-Battles" target="_blank" rel="noopener"><img src="roblox_icons/tb.webp" width="256" height="256" loading="lazy" alt=""><span><strong>Tongue Battles</strong>250M+ visits, about 2,000 strings</span></a></li>
-              <li><a href="https://www.roblox.com/games/12701714080/Clicker-Mining-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/cms.webp" width="512" height="512" loading="lazy" alt=""><span><strong>Clicker Mining Simulator</strong>150M+ visits, about 3,000 strings</span></a></li>
-            </ul>
+            <h3>Why French and Turkish?</h3>
+            <p>Both are major gaming markets: over 4.43% of Roblox players are from Turkey, and there are 10M+ French speakers across Canada and Europe. Translating into both reaches two active, creative communities.</p>
           </div>
-          <figure>
+          <div>
+            <h3>How I work</h3>
+            <p>I care about cultural accuracy, tone and immersion, not just the words. I deliver on time, stay in touch with the client, and keep improving the text with their feedback.</p>
+          </div>
+        </div>
+
+        <h3 class="quotes-title reveal">What clients say</h3>
+        <div class="quotes">
+          <figure class="reveal">
             <blockquote>Ener translated Weapon Fighting Simulator, Clicker Mining Simulator and Tongue Battles into French. I cannot recommend his services enough — he did great work and kept proofreading to ensure we had the best result possible. If you are in need of quality translations, look no further than Ener.</blockquote>
-            <figcaption><strong>TkSea</strong>, owner of Lightning Dragon Studios</figcaption>
+            <figcaption><strong>TkSea</strong>Owner of Lightning Dragon Studios</figcaption>
           </figure>
-        </article>
-
-        <article class="client">
-          <div>
-            <h3>Markers Epic Memers</h3>
-            <ul class="games">
-              <li><a href="https://www.roblox.com/games/7896264844/Find-the-Markers-320" target="_blank" rel="noopener"><img src="roblox_icons/ftm.webp" width="512" height="512" loading="lazy" alt=""><span><strong>Find the Markers</strong>1B+ visits, about 1,500 strings</span></a></li>
-            </ul>
-          </div>
-          <figure>
+          <figure class="reveal">
             <blockquote>Ener translated Find the Markers into French with impressive accuracy and attention to detail. He was professional, and efficient throughout the entire project. I’d absolutely recommend Ener to anyone looking for a reliable and talented translator.</blockquote>
-            <figcaption><strong>qCosmo</strong>, owner of Markers Epic Memers</figcaption>
+            <figcaption><strong>qCosmo</strong>Owner of Markers Epic Memers</figcaption>
           </figure>
-        </article>
-
-        <article class="client">
-          <div>
-            <h3>Summit Studio Games</h3>
-            <ul class="games">
-              <li><a href="https://www.roblox.com/games/171391948/Sides-Vehicle-Simulator" target="_blank" rel="noopener"><img src="roblox_icons/vsim.webp" width="512" height="512" loading="lazy" alt=""><span><strong>Vehicle Simulator</strong>650M+ visits, into Turkish</span></a></li>
-            </ul>
-          </div>
-          <figure>
+          <figure class="reveal">
             <blockquote>Ener handled the Turkish localization of Vehicle Simulator flawlessly. He was committed to maintaining the authenticity of the game’s experience for Turkish players. The quality of his work exceeded our expectations, and his professionalism made collaboration easier. I wouldn’t hesitate to work with him again.</blockquote>
-            <figcaption><strong>Simbuilder</strong>, owner of Summit Studio Games</figcaption>
+            <figcaption><strong>Simbuilder</strong>Owner of Summit Studio Games</figcaption>
           </figure>
-        </article>
-
-        <article class="client">
-          <div>
-            <h3>Virtual Valley Games</h3>
-            <ul class="games">
-              <li><a href="https://www.roblox.com/games/7993293100/Tsunami-Game" target="_blank" rel="noopener"><img src="roblox_icons/tg.webp" width="512" height="512" loading="lazy" alt=""><span><strong>Tsunami Game</strong>250M+ visits, about 2,000 strings</span></a></li>
-            </ul>
-          </div>
-          <p class="your-turn">Got a game that should speak French or Turkish? <a class="link" href="#contact">Write to me</a></p>
-        </article>
+        </div>
       </div>
     </section>
 
     <!-- YouTube -->
-    <section id="youtube" class="youtube">
-      <div class="wrap youtube-grid">
-        <div>
+    <section id="youtube" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head reveal">
           <h2>My YouTube journey</h2>
-          <dl class="story">
-            <div>
-              <dt>July 2024</dt>
-              <dd>I started an English channel and posted Shorts every day: viral, relatable stories with some humor. Within weeks they were taking off.</dd>
-            </div>
-            <div>
-              <dt>October 2024</dt>
-              <dd>The channel passed 100,000 subscribers after three months. I opened a French one, a first in its niche, and it grew to 80,000 in a month.</dd>
-            </div>
-            <div>
-              <dt>November 2024</dt>
-              <dd>With 250,000 subscribers between them and over 5 million views, I sold both channels to make room for new projects.</dd>
-            </div>
-          </dl>
+          <p class="lead">Two channels, two languages and over 250,000 subscribers combined, in about five months.</p>
         </div>
-        <figure>
-          <img src="images/youtube-play-button.webp" width="1200" height="704" loading="lazy" alt="YouTube Silver Play Button award next to its letter">
-          <figcaption>The Silver Play Button YouTube sent me for 100,000 subscribers.</figcaption>
-        </figure>
+
+        <div class="youtube-grid">
+          <ol class="timeline" id="timeline">
+            <li class="reveal">
+              <time datetime="2024-07">July 2024</time>
+              <h3>Started my first channel, in English</h3>
+              <p>I began posting daily Shorts about viral and relatable stories, blending humor and storytelling. Within weeks, the videos were gaining traction in the English-speaking community.</p>
+            </li>
+            <li class="reveal">
+              <time datetime="2024-10">October 2024</time>
+              <h3>Passed 100K and started a French channel</h3>
+              <p>Three months in, the first channel passed <strong>100K subscribers</strong>. The French channel, a first in its niche, grew to <strong>80K subscribers</strong> in a month.</p>
+            </li>
+            <li class="reveal">
+              <time datetime="2024-11">November 2024</time>
+              <h3>Sold both channels</h3>
+              <p>With <strong>250K subscribers</strong> combined and over 5 million total views, I sold both channels to focus on new creative and technical projects.</p>
+            </li>
+          </ol>
+          <figure class="trophy reveal">
+            <img src="images/youtube-play-button.webp" width="1200" height="704" loading="lazy" alt="YouTube Silver Play Button award">
+            <figcaption>My Silver Play Button, for 100,000 subscribers</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- Studies -->
-    <section id="coding" class="plain studies">
-      <div class="wrap studies-grid">
-        <div>
-          <h2>Studies and code</h2>
-          <p class="lead">I'm doing a BSc in Computer Science at Haute École Léonard de Vinci in Brussels, specializing in application development.</p>
-          <p>This site is one of my projects too. It's plain HTML, CSS and JavaScript, and you can <a class="link" href="https://github.com/nrvvv/ener-portfolio" target="_blank" rel="noopener">read the code on GitHub</a>.</p>
+    <!-- Code -->
+    <section id="coding" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Code and studies</h2>
+          <p class="lead">I'm studying for a BSc in Computer Science, specializing in application development, at Haute École Léonard de Vinci in Brussels.</p>
         </div>
-        <div class="tables">
-          <table>
-            <caption>What I code in</caption>
-            <tbody>
-              <tr><th scope="row">Java, Python</th><td>Advanced</td></tr>
-              <tr><th scope="row">SQL, HTML/CSS, JavaScript</th><td>Intermediate</td></tr>
-              <tr><th scope="row">LaTeX</th><td>Beginner</td></tr>
-              <tr><th scope="row">Flask, Git, IntelliJ, SQLite, Roblox Studio</th><td>Tools</td></tr>
-            </tbody>
-          </table>
-          <table>
-            <caption>What I speak</caption>
-            <tbody>
-              <tr><th scope="row">French, Turkish</th><td>Native</td></tr>
-              <tr><th scope="row">English</th><td>C1, IELTS and Cambridge</td></tr>
-              <tr><th scope="row">German, Slovak</th><td>A2</td></tr>
-              <tr><th scope="row">Dutch</th><td>A1</td></tr>
-            </tbody>
-          </table>
+
+        <div class="skills-grid">
+          <div class="reveal">
+            <h3>Programming</h3>
+            <ul class="levels">
+              <li><span>Java</span><i data-level="3"></i><em>Advanced</em></li>
+              <li><span>Python</span><i data-level="3"></i><em>Advanced</em></li>
+              <li><span>SQL</span><i data-level="2"></i><em>Intermediate</em></li>
+              <li><span>HTML/CSS</span><i data-level="2"></i><em>Intermediate</em></li>
+              <li><span>JavaScript</span><i data-level="2"></i><em>Intermediate</em></li>
+              <li><span>LaTeX</span><i data-level="1"></i><em>Beginner</em></li>
+            </ul>
+            <p class="tools">Tools: Flask, Git, IntelliJ, SQLite, Roblox Studio</p>
+          </div>
+          <div class="reveal">
+            <h3>Languages</h3>
+            <ul class="levels levels-plain">
+              <li><span>French</span><em>Native</em></li>
+              <li><span>Turkish</span><em>Native</em></li>
+              <li><span>English</span><em>C1, IELTS and Cambridge certified</em></li>
+              <li><span>German</span><em>A2</em></li>
+              <li><span>Slovak</span><em>A2</em></li>
+              <li><span>Dutch</span><em>A1</em></li>
+            </ul>
+          </div>
         </div>
+
+        <ul class="projects">
+          <li class="reveal"><a href="#game"><h3>Roll a Monkey</h3><p>A Roblox game about rolling for rare monkeys. In development, coming soon.</p><span>See the game</span></a></li>
+          <li class="reveal"><a href="#studio"><h3>Discord stats bot</h3><p>A Python bot that turns what happens in the game into reports for our team.</p><span>See the bot</span></a></li>
+          <li class="reveal"><a href="https://github.com/nrvvv/ener-portfolio" target="_blank" rel="noopener"><h3>This website</h3><p>Plain HTML, CSS and JavaScript, with no framework or template.</p><span>View the code <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span></a></li>
+        </ul>
       </div>
-      <div class="wrap parade" aria-hidden="true">
-        <img src="images/parade/basic_monkey.webp" width="127" height="190" loading="lazy" alt="">
-        <img src="images/parade/pirate_monkey.webp" width="130" height="189" loading="lazy" alt="">
-        <img src="images/parade/shark_suit_monkey.webp" width="116" height="184" loading="lazy" alt="">
-        <img src="images/parade/jade_dragon.webp" width="119" height="183" loading="lazy" alt="">
-        <img src="images/parade/banana_monkey.webp" width="115" height="188" loading="lazy" alt="">
-        <img src="images/parade/samurai_monkey.webp" width="126" height="184" loading="lazy" alt="">
-        <img src="images/parade/gorilla_king.webp" width="135" height="185" loading="lazy" alt="">
-        <img src="images/parade/phoenix_monkey.webp" width="148" height="185" loading="lazy" alt="">
-        <img src="images/parade/magma_monkey.webp" width="115" height="188" loading="lazy" alt="">
-        <img src="images/parade/sky_king.webp" width="127" height="189" loading="lazy" alt="">
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="wrap reveal">
+        <h2>Get in touch</h2>
+        <p class="lead">For a translation, a collaboration or a question about the game, email me at</p>
+        <p class="email"><a href="mailto:ener.erdogan@gmail.com">ener.erdogan@gmail.com</a></p>
+        <div class="actions">
+          <button class="button button-main" id="copy-email" type="button" hidden>Copy email</button>
+          <a class="button" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> My CV</a>
+          <a class="button" href="https://www.linkedin.com/in/ener-erdogan-44b0592a6/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
+          <a class="button" href="https://github.com/nrvvv" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Contact -->
-  <footer id="contact" class="footer blueprint">
-    <div class="wrap">
-      <h2>Let's talk</h2>
-      <p class="lead">About a translation, a project, or the game.</p>
-      <p class="email"><a href="mailto:ener.erdogan@gmail.com">ener.erdogan@gmail.com</a></p>
-      <p class="links">
-        <button class="button" id="copy-email" type="button" hidden>Copy the address</button>
-        <a class="link" href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">My CV</a>
-        <a class="link" href="https://www.linkedin.com/in/ener-erdogan-44b0592a6/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="link" href="https://github.com/nrvvv" target="_blank" rel="noopener">GitHub</a>
-      </p>
-      <div class="footer-end">
-        <p>© <span id="year">2026</span> Ener Erdogan</p>
-        <p><a href="#home">Back to the top</a></p>
-      </div>
+  <footer class="footer">
+    <canvas id="binaryCanvas" aria-hidden="true"></canvas>
+    <div class="wrap footer-row">
+      <p>© <span id="year">2026</span> Ener Erdogan</p>
+      <ul>
+        <li><a href="#game">Game</a></li>
+        <li><a href="#studio">Studio</a></li>
+        <li><a href="#translation">Translation</a></li>
+        <li><a href="#youtube">YouTube</a></li>
+        <li><a href="#coding">Code</a></li>
+        <li><a href="#home">Back to top</a></li>
+      </ul>
     </div>
   </footer>
+
 </body>
 </html>

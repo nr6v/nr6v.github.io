@@ -13,18 +13,17 @@ Designed entirely from scratch, the goal was to make it intuitive — just by sc
 
 ## 🏗️ Structure
 
-This website is structured into 8 main parts:
-	•	Home: Introduces who I am.
-	•	Studio: Virtualize Studios, the Roblox studio I run with one other developer.
-	•	Game: Roll a Monkey, our first game (coming soon), with its 15 pictures and a mini roll machine to try.
-	•	Bots: The Discord bot we built to follow how players progress.
-	•	Translation: The games I translated, grouped by client, with what each client says.
-	•	YouTube: How my two channels grew.
-	•	Studies: My degree, what I code in and the languages I speak.
-	•	Contact: Email, CV, LinkedIn and GitHub.
+This website is structured into 7 main parts:
+	•	Home: Introduces who I am, with key numbers, over a field of blue stars that follows the mouse.
+	•	Game: Presents Roll a Monkey (coming soon), with pictures of the game and a mini roll machine to try.
+	•	Studio: Virtualize Studios, the Roblox studio I run with one other developer, and the Discord bot we built.
+	•	Translation: A showcase of my localization work, the languages I translate into, and what clients say.
+	•	YouTube: A timeline of my growth and milestones from producing Shorts and running channels.
+	•	Code: My studies, programming skills, languages and projects.
+	•	Contact: Easy ways to reach me: email, CV, LinkedIn and GitHub.
 
 ## 🔒 Security
-	•	The site only loads its own files: no trackers, no cookies, no outside scripts or fonts.
+	•	No trackers, no cookies and no outside scripts. The only thing loaded from elsewhere is the font, from Google Fonts.
 	•	A Content Security Policy in index.html blocks everything else, so scripts and styles must stay in script.js and style.css (nothing inline).
 
 ## 📱 Responsiveness
@@ -75,4 +74,4 @@ This project is released under the MIT License — you are free to use, modify, 
 🎬 Content Creator | 🌍 Translator | 💻 Developer  
 
 ## 🙏 Credits
-	•	Font: Rubik, under the SIL Open Font License (fonts/OFL.txt)
+	•	Font: Zalando Sans, under the SIL Open Font License, served by Google Fonts
