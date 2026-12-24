@@ -27,8 +27,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zalando+Sans:wght@400;500;600;700&family=Zalando+Sans+Expanded:wght@700;800&display=swap">
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="script.js?v=6" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="script.js?v=7" defer></script>
 </head>
 <body>
 
@@ -328,17 +328,36 @@
   </main>
 
   <footer class="footer">
-    <canvas id="binaryCanvas" aria-hidden="true"></canvas>
-    <div class="wrap footer-row">
-      <p>© <span id="year">2026</span> Ener Erdogan</p>
-      <ul>
-        <li><a href="#game">Game</a></li>
-        <li><a href="#studio">Studio</a></li>
-        <li><a href="#translation">Translation</a></li>
-        <li><a href="#youtube">YouTube</a></li>
-        <li><a href="#coding">Code</a></li>
-        <li><a href="#home">Back to top</a></li>
-      </ul>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-about">
+          <p class="footer-name">Ener Erdogan</p>
+          <p>Computer science student in Brussels, building Roblox games and translating them into French and Turkish.</p>
+        </div>
+        <nav aria-labelledby="footer-site">
+          <p class="footer-title" id="footer-site">On this site</p>
+          <ul>
+            <li><a href="#game">Game</a></li>
+            <li><a href="#studio">Studio</a></li>
+            <li><a href="#translation">Translation</a></li>
+            <li><a href="#youtube">YouTube</a></li>
+            <li><a href="#coding">Code</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-links">
+          <p class="footer-title" id="footer-links">Find me</p>
+          <ul>
+            <li><a href="mailto:ener.erdogan@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/ener-erdogan/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/nr6v" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="CV_ERDOGAN_ENER_ENGL.pdf" target="_blank" rel="noopener" type="application/pdf">My CV</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Ener Erdogan</p>
+        <a href="#home">Back to top</a>
+      </div>
     </div>
   </footer>
 

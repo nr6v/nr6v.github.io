@@ -300,54 +300,6 @@ run(() => {
   });
 });
 
-// Footer: falling binary digits
-run(() => {
-  const canvas = byId("binaryCanvas");
-  const context = canvas.getContext("2d");
-  const FONT = 16;
-  let width = 0;
-  let height = 0;
-  let drops = [];
-  const fit = () => {
-    const ratio = Math.min(window.devicePixelRatio || 1, 2);
-    if (canvas.clientWidth === width && canvas.clientHeight === height) return;
-    width = canvas.clientWidth;
-    height = canvas.clientHeight;
-    canvas.width = width * ratio;
-    canvas.height = height * ratio;
-    context.setTransform(ratio, 0, 0, ratio, 0, 0);
-    context.font = FONT + "px ui-monospace, Menlo, Consolas, monospace";
-    drops = Array.from({ length: Math.ceil(width / FONT) }, () => Math.random() * -24);
-    for (let i = 0; i < 40; i++) step();
-  };
-  const step = () => {
-    context.globalCompositeOperation = "destination-out"; // fades the older digits
-    context.fillStyle = "rgba(0, 0, 0, 0.14)";
-    context.fillRect(0, 0, width, height);
-    context.globalCompositeOperation = "source-over";
-    context.fillStyle = "#00bfff";
-    drops.forEach((drop, index) => {
-      context.fillText(Math.random() < 0.5 ? "0" : "1", index * FONT, drop * FONT);
-      drops[index] = drop * FONT > height && Math.random() > 0.95 ? 0 : drop + 1;
-    });
-  };
-  new ResizeObserver(fit).observe(canvas);
-  fit();
-  if (reduceMotion) return;
-  let visible = false;
-  let last = 0;
-  const loop = (time) => {
-    if (!visible) return;
-    if (time - last > 62) { last = time; step(); }
-    requestAnimationFrame(loop);
-  };
-  new IntersectionObserver((entries) => {
-    const now = entries[entries.length - 1].isIntersecting;
-    if (now && !visible) requestAnimationFrame(loop);
-    visible = now;
-  }).observe(canvas);
-});
-
 // The small "Roll a Monkey" machine
 run(() => {
   const monkeys = [
