@@ -283,18 +283,24 @@ main, .footer { position: relative; z-index: 1; }
 .projects span { display: inline-flex; align-items: center; gap: 5px; margin-top: auto; color: var(--blue); font-weight: 600; }
 
 /* ---------- Contact and footer ---------- */
-.contact { border-top: 1px solid var(--line); }
+.contact { border-top: 1px solid var(--line); padding-bottom: 52px; }
 .contact .lead { margin-top: 18px; }
 .email { margin: 6px 0 32px; font-family: var(--display); font-weight: 800; font-size: clamp(0.9rem, 5.3vw, 2.7rem); letter-spacing: -0.02em; line-height: 1.3; }
 .email a { display: inline-block; padding: 0.15em 0 0.2em; text-decoration-color: var(--blue); text-decoration-thickness: 3px; text-underline-offset: 0.18em; }
 .email a:hover { color: var(--blue); }
 
-#binaryCanvas { width: 100%; height: clamp(150px, 21vw, 250px); opacity: 0.6; -webkit-mask-image: linear-gradient(transparent, #000 75%); mask-image: linear-gradient(transparent, #000 75%); }
-.footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; padding: 18px 0 30px; border-top: 1px solid var(--line); color: var(--muted); }
+#binaryCanvas { width: 100%; height: clamp(210px, 22vw, 300px); opacity: 0.6; -webkit-mask-image: linear-gradient(transparent, #000 45%, #000 55%, transparent); mask-image: linear-gradient(transparent, #000 45%, #000 55%, transparent); }
+.footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px; padding: 0 0 28px; font-size: 1rem; color: var(--muted); }
 .footer-row ul { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .footer-row a, .footer-row p { display: block; padding: 8px 0; }
 .footer-row a { text-decoration: none; transition: color 0.2s; }
 .footer-row a:hover { color: var(--text); }
+@media (max-width: 760px) {
+  .footer-row { flex-direction: column-reverse; align-items: stretch; }
+}
+@media (max-width: 480px) {
+  .footer-row ul { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; }
+}
 
 /* ---------- Things that rise into place. If the script doesn't load, they show after 3 seconds. ---------- */
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
